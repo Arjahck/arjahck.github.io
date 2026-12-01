@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="196" viewBox="0 0 680 196" role="img" aria-label="The agent layer. From the context pack, the model plans, three specialists work and propose changes, code runs five checks on every proposal and sends rejections back with the reason, the model reviews, and a code gate of seven rules checks the whole change set. If the gate fails, the run gets one revision. The output is a change set and questions.">
+  <defs><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E665D"/></marker></defs>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#1F1E1C">
+    <rect x="0" y="20" width="84" height="44" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+    <text x="42" y="38" font-size="12" font-weight="bold">Context</text><text x="42" y="54" font-size="11" fill="#6E665D">pack</text>
+    <rect x="99" y="20" width="84" height="44" fill="#4A1414"/>
+    <text x="141" y="38" font-size="12" font-weight="bold" fill="#F4F1EC">Plan</text><text x="141" y="54" font-size="11" fill="#E9E4DC">splits tasks</text>
+    <rect x="199" y="20" width="84" height="44" fill="#4A1414"/>
+    <text x="241" y="38" font-size="12" font-weight="bold" fill="#F4F1EC">Specialists</text><text x="241" y="54" font-size="11" fill="#E9E4DC">three at once</text>
+    <rect x="298" y="20" width="84" height="44" fill="#E9E4DC"/>
+    <text x="340" y="38" font-size="12" font-weight="bold">Five checks</text><text x="340" y="54" font-size="11" fill="#6E665D">per proposal</text>
+    <rect x="397" y="20" width="84" height="44" fill="#4A1414"/>
+    <text x="439" y="38" font-size="12" font-weight="bold" fill="#F4F1EC">Review</text><text x="439" y="54" font-size="11" fill="#E9E4DC">ask or finish</text>
+    <rect x="497" y="20" width="84" height="44" fill="#E9E4DC"/>
+    <text x="539" y="38" font-size="12" font-weight="bold">Gate</text><text x="539" y="54" font-size="11" fill="#6E665D">seven rules</text>
+    <rect x="596" y="20" width="84" height="44" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+    <text x="638" y="38" font-size="12" font-weight="bold">Change set</text><text x="638" y="54" font-size="11" fill="#6E665D">and questions</text>
+    <g stroke="#6E665D" stroke-width="1.25" fill="none">
+      <line x1="84" y1="42" x2="97" y2="42" marker-end="url(#m3)"/>
+      <line x1="183" y1="42" x2="197" y2="42" marker-end="url(#m3)"/>
+      <line x1="283" y1="42" x2="296" y2="42" marker-end="url(#m3)"/>
+      <line x1="382" y1="42" x2="395" y2="42" marker-end="url(#m3)"/>
+      <line x1="481" y1="42" x2="495" y2="42" marker-end="url(#m3)"/>
+      <line x1="581" y1="42" x2="594" y2="42" marker-end="url(#m3)"/>
+      <polyline points="340,64 340,88 241,88 241,66" marker-end="url(#m3)"/>
+      <polyline points="539,64 539,128 141,128 141,66" marker-end="url(#m3)"/>
+    </g>
+    <text x="290" y="104" font-size="11" fill="#6E665D">rejected, with the reason</text>
+    <text x="340" y="146" font-size="11" fill="#6E665D">gate fails: one revision</text>
+    <g font-size="12" text-anchor="start" fill="#6E665D">
+      <rect x="0" y="172" width="14" height="14" fill="#E9E4DC"/><text x="20" y="183">code</text>
+      <rect x="70" y="172" width="14" height="14" fill="#4A1414"/><text x="90" y="183">model</text>
+      <rect x="146" y="172" width="14" height="14" fill="none" stroke="#A89F94" stroke-width="1.5"/><text x="166" y="183">data</text>
+    </g>
+  </g>
+</svg>

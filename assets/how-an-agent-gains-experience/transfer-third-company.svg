@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="226" viewBox="0 -30 680 226" role="img" aria-label="Six runs at the third company. The leaver was solved in all six runs. The all-staff nesting was solved in none of the three runs without patterns and in all three runs with patterns. The old unit's group was solved in none of the six runs. Score per run: 1 of 3 without patterns, 2 of 3 with patterns.">
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#6E665D">
+    <rect x="0.0" y="-23.0" width="14" height="14" fill="#4A1414"/>
+    <text x="22.0" y="-11.5">Solved in that run</text>
+    <rect x="143.92" y="-22.25" width="12.5" height="12.5" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+    <text x="165.2" y="-11.5">Not solved</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1F1E1C">
+    <g text-anchor="middle" font-size="12" fill="#6E665D"><text x="331" y="20">No patterns</text><text x="471" y="20">With the two patterns</text></g>
+    <text x="0" y="52">Leaver still enabled</text>
+    <text x="0" y="90">All-staff group nested in HR group</text>
+    <text x="0" y="128">Old unit's group after a merger</text>
+    <text x="0" y="176" fill="#6E665D" font-size="12">Score per run, of 3</text>
+    <g fill="#4A1414">
+      <rect x="290" y="33" width="26" height="26"><title>No patterns, run 1: solved</title></rect><rect x="318" y="33" width="26" height="26"><title>No patterns, run 2: solved</title></rect><rect x="346" y="33" width="26" height="26"><title>No patterns, run 3: solved</title></rect>
+      <rect x="430" y="33" width="26" height="26"><title>Patterns, run 1: solved</title></rect><rect x="458" y="33" width="26" height="26"><title>Patterns, run 2: solved</title></rect><rect x="486" y="33" width="26" height="26"><title>Patterns, run 3: solved</title></rect>
+      <rect x="430" y="71" width="26" height="26"><title>Patterns, run 1: solved</title></rect><rect x="458" y="71" width="26" height="26"><title>Patterns, run 2: solved</title></rect><rect x="486" y="71" width="26" height="26"><title>Patterns, run 3: solved</title></rect>
+    </g>
+    <g fill="none" stroke="#A89F94" stroke-width="1.5">
+      <rect x="291" y="72" width="24" height="24"><title>No patterns, run 1: not solved</title></rect><rect x="319" y="72" width="24" height="24"><title>No patterns, run 2: not solved</title></rect><rect x="347" y="72" width="24" height="24"><title>No patterns, run 3: not solved</title></rect>
+      <rect x="291" y="110" width="24" height="24"><title>No patterns, run 1: not solved</title></rect><rect x="319" y="110" width="24" height="24"><title>No patterns, run 2: not solved</title></rect><rect x="347" y="110" width="24" height="24"><title>No patterns, run 3: not solved</title></rect>
+      <rect x="431" y="110" width="24" height="24"><title>Patterns, run 1: not solved</title></rect><rect x="459" y="110" width="24" height="24"><title>Patterns, run 2: not solved</title></rect><rect x="487" y="110" width="24" height="24"><title>Patterns, run 3: not solved</title></rect>
+    </g>
+    <g text-anchor="middle" font-size="13" font-weight="bold">
+      <text x="303" y="176">1</text><text x="331" y="176">1</text><text x="359" y="176">1</text>
+      <text x="443" y="176">2</text><text x="471" y="176">2</text><text x="499" y="176">2</text>
+    </g>
+    <g font-size="11" fill="#6E665D">
+      <text x="530" y="50">has a signal</text>
+      <text x="530" y="88">found by a pattern</text>
+      <text x="530" y="120">tool could not</text><text x="530" y="134">query the history</text>
+    </g>
+  </g>
+</svg>

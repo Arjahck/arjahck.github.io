@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="182" viewBox="0 18 680 182" role="img" aria-label="The experience loop. Company data flows into the knowledge layer, the agent layer reads it and writes a change set and questions, the expert reviews them, and the expert's answers and corrections are written by code into the knowledge layer as facts and rules.">
+  <defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E665D"/></marker></defs>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#1F1E1C">
+    <rect x="0" y="32" width="112" height="56" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+    <text x="56" y="56" font-size="12" font-weight="bold">Company data</text><text x="56" y="74" font-size="11" fill="#6E665D">exports, documents</text>
+    <rect x="142" y="32" width="112" height="56" fill="#E9E4DC"/>
+    <text x="198" y="56" font-size="12" font-weight="bold">Knowledge layer</text><text x="198" y="74" font-size="11" fill="#6E665D">facts with sources</text>
+    <rect x="284" y="32" width="112" height="56" fill="#E9E4DC"/>
+    <text x="340" y="56" font-size="12" font-weight="bold">Agent layer</text><text x="340" y="74" font-size="11" fill="#6E665D">plans, proposes</text>
+    <rect x="426" y="32" width="112" height="56" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+    <text x="482" y="56" font-size="12" font-weight="bold">Change set</text><text x="482" y="74" font-size="11" fill="#6E665D">and questions</text>
+    <rect x="568" y="32" width="112" height="56" fill="#F4F1EC" stroke="#1F1E1C" stroke-width="1.5"/>
+    <text x="624" y="56" font-size="12" font-weight="bold">Expert</text><text x="624" y="74" font-size="11" fill="#6E665D">reviews, corrects</text>
+    <g stroke="#6E665D" stroke-width="1.25" fill="none">
+      <line x1="112" y1="60" x2="140" y2="60" marker-end="url(#m1)"/>
+      <line x1="254" y1="60" x2="282" y2="60" marker-end="url(#m1)"/>
+      <line x1="396" y1="60" x2="424" y2="60" marker-end="url(#m1)"/>
+      <line x1="538" y1="60" x2="566" y2="60" marker-end="url(#m1)"/>
+      <polyline points="624,88 624,140 198,140 198,90" marker-end="url(#m1)"/>
+    </g>
+    <text x="411" y="164" font-size="12">answers and corrections, written by code as facts and rules</text>
+    <text x="411" y="182" font-size="11" fill="#6E665D">applied between runs</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="330" viewBox="0 -30 680 330" role="img" aria-label="Knowledge gap and reasoning gap per number of corrections. With no correction, the system was right for what it knew on 6.67 of 7 and right as the IT lead wants on 3.00, so the gap was almost all knowledge. With four corrections both scores are 5.24, so the knowledge gap is closed and the remaining 1.76 points are reasoning.">
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#6E665D">
+    <rect x="0.0" y="-17.0" width="18" height="2" fill="#4A1414"/>
+    <text x="26.0" y="-11.5">As the IT lead wants</text>
+    <rect x="163.8" y="-17.0" width="18" height="2" fill="#8C7F72"/>
+    <text x="189.8" y="-11.5">Right for what it knew</text>
+    <rect x="334.0" y="-23.0" width="14" height="14" fill="#D3CCC2" fill-opacity="0.6"/>
+    <text x="356.0" y="-11.5">Knowledge gap</text>
+    <rect x="465.7" y="-23.0" width="14" height="14" fill="#4A1414" fill-opacity="0.12"/>
+    <text x="487.7" y="-11.5">Reasoning gap</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6E665D">
+    <g stroke="#E6DFD4" stroke-width="1">
+      <line x1="56" y1="256" x2="640" y2="256"/><line x1="56" y1="212" x2="640" y2="212"/><line x1="56" y1="168" x2="640" y2="168"/>
+      <line x1="56" y1="124" x2="640" y2="124"/><line x1="56" y1="80" x2="640" y2="80"/>
+    </g>
+    <polygon points="96,36 600,36 600,113.4 474,84 348,50.5 222,43.9 96,50.5" fill="#4A1414" fill-opacity="0.12"/>
+    <polygon points="96,50.5 222,43.9 348,50.5 474,84 600,113.4 474,128 348,138.5 222,175.9 96,212" fill="#D3CCC2" fill-opacity="0.6"/>
+    <line x1="56" y1="36" x2="640" y2="36" stroke="#1F1E1C" stroke-width="1"/>
+    <g text-anchor="end"><text x="44" y="260">2</text><text x="44" y="216">3</text><text x="44" y="172">4</text><text x="44" y="128">5</text><text x="44" y="84">6</text><text x="44" y="40">7</text></g>
+    <text x="0" y="14">Score, of 7</text>
+    <g text-anchor="middle"><text x="96" y="276">0</text><text x="222" y="276">1</text><text x="348" y="276">2</text><text x="474" y="276">3</text><text x="600" y="276">4</text></g>
+    <text x="348" y="296" text-anchor="middle">Corrections applied</text>
+    <polyline points="96,50.5 222,43.9 348,50.5 474,84 600,113.4" fill="none" stroke="#8C7F72" stroke-width="2" stroke-linejoin="round"/>
+    <polyline points="96,212 222,175.9 348,138.5 474,128 600,113.4" fill="none" stroke="#4A1414" stroke-width="2" stroke-linejoin="round"/>
+    <g stroke="#F4F1EC" stroke-width="2">
+      <circle cx="96" cy="50.5" r="4.5" fill="#8C7F72"><title>0 corrections, right for what it knew: 6.67</title></circle>
+      <circle cx="222" cy="43.9" r="4.5" fill="#8C7F72"><title>1 correction, right for what it knew: 6.82</title></circle>
+      <circle cx="348" cy="50.5" r="4.5" fill="#8C7F72"><title>2 corrections, right for what it knew: 6.67</title></circle>
+      <circle cx="474" cy="84" r="4.5" fill="#8C7F72"><title>3 corrections, right for what it knew: 5.91</title></circle>
+      <circle cx="96" cy="212" r="4.5" fill="#4A1414"><title>0 corrections, as the IT lead wants: 3.00</title></circle>
+      <circle cx="222" cy="175.9" r="4.5" fill="#4A1414"><title>1 correction, as the IT lead wants: 3.82</title></circle>
+      <circle cx="348" cy="138.5" r="4.5" fill="#4A1414"><title>2 corrections, as the IT lead wants: 4.67</title></circle>
+      <circle cx="474" cy="128" r="4.5" fill="#4A1414"><title>3 corrections, as the IT lead wants: 4.91</title></circle>
+      <circle cx="600" cy="113.4" r="5" fill="#4A1414"><title>4 corrections, both scores: 5.24</title></circle>
+    </g>
+    <text x="180" y="128" text-anchor="middle" fill="#1F1E1C">Knowledge gap</text>
+    <text x="545" y="70" text-anchor="middle" fill="#1F1E1C">Reasoning gap</text>
+    <text x="608" y="132" fill="#1F1E1C">both 5.24</text>
+  </g>
+</svg>

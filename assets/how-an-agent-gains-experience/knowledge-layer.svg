@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="186" viewBox="0 0 680 186" role="img" aria-label="The knowledge layer. Seven exports are mapped by code, then reconciled and resolved. Documents are read by the model, and code checks every quote. Both become facts with source, evidence and rank. Code computes signals from the facts, and a context pack is what the agent sees first.">
+  <defs><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E665D"/></marker></defs>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#1F1E1C">
+    <rect x="0" y="16" width="90" height="44" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+    <text x="45" y="34" font-size="12" font-weight="bold">Exports</text><text x="45" y="50" font-size="11" fill="#6E665D">HR, directories</text>
+    <rect x="110" y="16" width="80" height="44" fill="#E9E4DC"/>
+    <text x="150" y="34" font-size="12" font-weight="bold">Map</text><text x="150" y="50" font-size="11" fill="#6E665D">by code</text>
+    <rect x="210" y="16" width="110" height="44" fill="#E9E4DC"/>
+    <text x="265" y="34" font-size="12" font-weight="bold">Reconcile</text><text x="265" y="50" font-size="11" fill="#6E665D">and resolve</text>
+    <rect x="0" y="92" width="90" height="44" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+    <text x="45" y="110" font-size="12" font-weight="bold">Documents</text><text x="45" y="126" font-size="10" fill="#6E665D">contracts, memos</text>
+    <rect x="110" y="92" width="80" height="44" fill="#4A1414"/>
+    <text x="150" y="110" font-size="12" font-weight="bold" fill="#F4F1EC">Read</text><text x="150" y="126" font-size="11" fill="#E9E4DC">extract facts</text>
+    <rect x="210" y="92" width="110" height="44" fill="#E9E4DC"/>
+    <text x="265" y="110" font-size="12" font-weight="bold">Quote check</text><text x="265" y="126" font-size="11" fill="#6E665D">quote must exist</text>
+    <rect x="342" y="16" width="76" height="120" fill="none" stroke="#1F1E1C" stroke-width="1.5"/>
+    <text x="380" y="62" font-size="12" font-weight="bold">Facts</text><text x="380" y="80" font-size="11" fill="#6E665D">source,</text><text x="380" y="94" font-size="11" fill="#6E665D">evidence,</text><text x="380" y="108" font-size="11" fill="#6E665D">rank</text>
+    <rect x="440" y="54" width="80" height="44" fill="#E9E4DC"/>
+    <text x="480" y="72" font-size="12" font-weight="bold">Signals</text><text x="480" y="88" font-size="11" fill="#6E665D">candidates</text>
+    <rect x="542" y="54" width="138" height="44" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+    <text x="611" y="72" font-size="12" font-weight="bold">Context pack</text><text x="611" y="88" font-size="11" fill="#6E665D">what the agent sees</text>
+    <g stroke="#6E665D" stroke-width="1.25" fill="none">
+      <line x1="90" y1="38" x2="108" y2="38" marker-end="url(#m2)"/>
+      <line x1="190" y1="38" x2="208" y2="38" marker-end="url(#m2)"/>
+      <line x1="320" y1="38" x2="340" y2="38" marker-end="url(#m2)"/>
+      <line x1="90" y1="114" x2="108" y2="114" marker-end="url(#m2)"/>
+      <line x1="190" y1="114" x2="208" y2="114" marker-end="url(#m2)"/>
+      <line x1="320" y1="114" x2="340" y2="114" marker-end="url(#m2)"/>
+      <line x1="418" y1="76" x2="438" y2="76" marker-end="url(#m2)"/>
+      <line x1="520" y1="76" x2="540" y2="76" marker-end="url(#m2)"/>
+    </g>
+    <g font-size="12" text-anchor="start" fill="#6E665D">
+      <rect x="0" y="162" width="14" height="14" fill="#E9E4DC"/><text x="20" y="173">code</text>
+      <rect x="70" y="162" width="14" height="14" fill="#4A1414"/><text x="90" y="173">model</text>
+      <rect x="146" y="162" width="14" height="14" fill="none" stroke="#A89F94" stroke-width="1.5"/><text x="166" y="173">data</text>
+    </g>
+  </g>
+</svg>

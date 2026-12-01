@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="262" viewBox="0 0 680 262" role="img" aria-label="The split between decisions computed by code and decisions judged by the model. In the identity use case, 14 of 21 kinds of decision are made by code and 7 by the model. A more abstract use case, shown as an illustration only, has more judgment. Corrections and patterns move decisions toward code over time. All use cases share one fixed frame.">
+  <defs><marker id="m6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E665D"/></marker></defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1F1E1C">
+    <text x="0" y="16" font-size="13" font-weight="bold">Translating identities, built and measured</text>
+    <g fill="#D3CCC2">
+      <rect x="0" y="26" width="28.57" height="30"/><rect x="32.57" y="26" width="28.57" height="30"/><rect x="65.14" y="26" width="28.57" height="30"/><rect x="97.71" y="26" width="28.57" height="30"/><rect x="130.29" y="26" width="28.57" height="30"/><rect x="162.86" y="26" width="28.57" height="30"/><rect x="195.43" y="26" width="28.57" height="30"/>
+      <rect x="228" y="26" width="28.57" height="30"/><rect x="260.57" y="26" width="28.57" height="30"/><rect x="293.14" y="26" width="28.57" height="30"/><rect x="325.71" y="26" width="28.57" height="30"/><rect x="358.29" y="26" width="28.57" height="30"/><rect x="390.86" y="26" width="28.57" height="30"/><rect x="423.43" y="26" width="28.57" height="30"/>
+    </g>
+    <g fill="#4A1414">
+      <rect x="456" y="26" width="28.57" height="30"/><rect x="488.57" y="26" width="28.57" height="30"/><rect x="521.14" y="26" width="28.57" height="30"/><rect x="553.71" y="26" width="28.57" height="30"/><rect x="586.29" y="26" width="28.57" height="30"/><rect x="618.86" y="26" width="28.57" height="30"/><rect x="651.43" y="26" width="28.57" height="30"/>
+    </g>
+    <text x="0" y="76" font-size="12" fill="#6E665D">14 computed by code</text>
+    <text x="680" y="76" font-size="12" fill="#6E665D" text-anchor="end">7 judged by the model, checked by code</text>
+    <text x="0" y="116" font-size="13" fill="#6E665D">A more abstract use case, illustrative and not built</text>
+    <rect x="0" y="126" width="228" height="30" fill="#D3CCC2" fill-opacity="0.5"/>
+    <rect x="232" y="126" width="448" height="30" fill="#4A1414" fill-opacity="0.35"/>
+    <text x="0" y="176" font-size="12" fill="#6E665D">fewer rules</text>
+    <text x="680" y="176" font-size="12" fill="#6E665D" text-anchor="end">more judgment</text>
+    <line x1="320" y1="198" x2="150" y2="198" stroke="#6E665D" stroke-width="1.25" marker-end="url(#m6)"/>
+    <text x="330" y="202" font-size="12">corrections and patterns move decisions toward code</text>
+    <rect x="0" y="222" width="680" height="34" fill="#E9E4DC"/>
+    <text x="340" y="243" font-size="12" text-anchor="middle">One frame for every use case: facts with sources, checks, gate, corrections, patterns, measurement</text>
+  </g>
+</svg>

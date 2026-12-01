@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="206" viewBox="0 0 680 206" role="img" aria-label="One correction becomes two things. As knowledge, a stated fact says the account is a service account owned by Finance, and the agent reads why it is idle. As a rule, a constraint forbids any change on the account, and code checks it on every proposal and at the gate.">
+  <defs><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E665D"/></marker></defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1F1E1C">
+    <rect x="0" y="48" width="196" height="110" fill="#F4F1EC" stroke="#1F1E1C" stroke-width="1.5"/>
+    <text x="14" y="72" font-size="13" font-weight="bold">The IT lead's correction</text>
+    <text x="14" y="96" font-size="12" fill="#6E665D">"erp.export runs the ERP</text>
+    <text x="14" y="113" font-size="12" fill="#6E665D">year-end export in January.</text>
+    <text x="14" y="130" font-size="12" fill="#6E665D">Owner: Finance. Keep it."</text>
+    <g text-anchor="middle">
+      <rect x="252" y="12" width="196" height="64" fill="#E9E4DC"/>
+      <text x="350" y="36" font-size="13" font-weight="bold">As knowledge</text>
+      <text x="350" y="54" font-size="11" fill="#6E665D">a stated fact: service account,</text>
+      <text x="350" y="68" font-size="11" fill="#6E665D">owner Finance</text>
+      <rect x="252" y="130" width="196" height="64" fill="#E9E4DC"/>
+      <text x="350" y="154" font-size="13" font-weight="bold">As a rule</text>
+      <text x="350" y="172" font-size="11" fill="#6E665D">a constraint: forbid any</text>
+      <text x="350" y="186" font-size="11" fill="#6E665D">change on erp.export</text>
+      <rect x="500" y="12" width="180" height="64" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+      <text x="590" y="36" font-size="13" font-weight="bold">The agent sees</text>
+      <text x="590" y="54" font-size="11" fill="#6E665D">why the account is idle,</text>
+      <text x="590" y="68" font-size="11" fill="#6E665D">and the orphan signal is gone</text>
+      <rect x="500" y="130" width="180" height="64" fill="none" stroke="#A89F94" stroke-width="1.5"/>
+      <text x="590" y="154" font-size="13" font-weight="bold">Code rejects</text>
+      <text x="590" y="172" font-size="11" fill="#6E665D">any change on the account,</text>
+      <text x="590" y="186" font-size="11" fill="#6E665D">per proposal and at the gate</text>
+      <text x="474" y="36" font-size="11" fill="#6E665D">reads</text>
+      <text x="474" y="154" font-size="11" fill="#6E665D">enforced</text>
+    </g>
+    <g stroke="#6E665D" stroke-width="1.25" fill="none">
+      <polyline points="196,103 222,103 222,44 250,44" marker-end="url(#m4)"/>
+      <polyline points="222,103 222,162 250,162" marker-end="url(#m4)"/>
+      <line x1="448" y1="44" x2="498" y2="44" marker-end="url(#m4)"/>
+      <line x1="448" y1="162" x2="498" y2="162" marker-end="url(#m4)"/>
+    </g>
+  </g>
+</svg>
