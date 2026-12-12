@@ -458,7 +458,7 @@ A closed loop means that no human approves the rule before it's deployed. The pr
 
 ## What I learned
 
-- **A wrong spec gives a rule and tests that agree with each other and are both wrong.** The upatch blocks java connecting to port 4444. But in the real chain, java never dials 4444; bash does, after it's started (see the Tetragon log above). That part of the rule can never fire. It came from my prompt, the agent followed it faithfully, and its tests were built from the same assumption, so they passed.
+- **If the spec is wrong, the rule and the tests are wrong together.** My prompt told the agent to block java from connecting to port 4444. But java never does that; bash does, once it's started (see the Tetragon log above). So that part of the rule can never fire. The agent built its tests on the same mistake, so they passed anyway.
 - An eBPF rule only helps when the attack makes the kernel do something new for the application. An in-memory web shell would pass the same rules unnoticed.
 - GLM 5.3 wrote, signed and tested both upatches in about 30 minutes. However, its tests couldn't show that the rule stops the real attack.
 - Shirudo isn't just a skill that teaches an LLM to write eBPF rules. It's a runtime that only loads signed upatches and records every change in the TPM; the agent skill is one part of it.
