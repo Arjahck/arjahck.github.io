@@ -458,12 +458,16 @@ A closed loop means that no human approves the rule before it's deployed. The pr
 
 ## What I learned
 
+- **A wrong spec gives a rule and tests that agree with each other and are both wrong.** The upatch blocks java connecting to port 4444. But in the real chain, java never dials 4444; bash does, after it's started (see the Tetragon log above). That part of the rule can never fire. It came from my prompt, the agent followed it faithfully, and its tests were built from the same assumption, so they passed.
 - An eBPF rule only helps when the attack makes the kernel do something new for the application. An in-memory web shell would pass the same rules unnoticed.
-- GLM 5.3 wrote, signed and tested both upatches in about 30 minutes. It also did the proved the that the rule blocks the attack and nothing else.
+- GLM 5.3 wrote, signed and tested both upatches in about 30 minutes. However, its tests couldn't show that the rule stops the real attack.
+- Shirudo isn't just a skill that teaches an LLM to write eBPF rules. It's a runtime that only loads signed upatches and records every change in the TPM; the agent skill is one part of it.
 
 ## Limitations
 
 - **One lab, one payload.** All results come from my own reverse shell on port 4444. A payload that dials out on port 443 would pass every port-based rule in this post.
+- **30 minutes vs. one hour isn't a fair comparison.** In my hour, I learned eBPF and Tetragon. The agent's 30 minutes didn't include validating the rule against the real exploit.
+- **"Allow everything else java does" isn't true in an enterprise.** Blocking java from connecting to port 389 breaks any Java application that authenticates against Active Directory over LDAP, which is common.
 - **Shirudo was not tested on a real JVM.** The Shirudo test VM runs no JVM, so I tested the upatches against a copy of bash named java. This shows that the hooks work, not that they stop the real Log4Shell exploit.
 - **Rules match names.** The Tetragon policies match binary paths, and the Shirudo upatches match the process name and the basename of the started binary. A payload that copies the shell to a new name (e.g. `/tmp/x`) and runs it would get through.
 
