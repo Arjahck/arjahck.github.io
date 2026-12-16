@@ -2,10 +2,12 @@
 layout: post
 title: "SenstvyGuard: LLM Gateway to keep sensitive data under control"
 date: 2026-12-16
+class: framed-images
 description: "A LiteLLM plug-in that checks every request against a company's register of sensitive data with a fine-tuned 4B model. It catches 99.5% of strictly confidential leaks in chat with 16 false alarms per 1,000 harmless chats; a 9B model without fine-tuning caught 71.8% of all leaks."
 ---
 
 ## The problem
+{: .tight}
 
 During my studies, which focused on cybersecurity, one of the critical areas that always came up was data security, an important part of the larger cybersecurity domain. When I started working professionally, I also worked in many environments where the focus was on implementing data security solutions.
 
@@ -13,8 +15,8 @@ In the last few years, with the shift that artificial intelligence brought to se
 
 Furthermore, I was looking for a problem that would let me learn about dataset engineering and model fine-tuning. For this reason, the idea came up to build a data security solution that detects sensitive data in LLM use cases with a fine-tuned model.
 
-
 ## The idea
+{: .tight}
 
 To solve this sub-problem (data loss prevention for sensitive data in LLM traffic) of the broader problem I've just described, I thought about training a model that understands sensitive data and can be hosted wherever necessary. Fine-tuning gives the model a sense of what sensitive data means for a specific industry, and also teaches it to use a register to detect sensitive data properly.
 
@@ -111,7 +113,7 @@ The UI has five pages:
 ![Decision drill-down](/assets/senstvyguard/screenshots/10_decision_agent_light.png)
 *A blocked agent request: what was leaked, how each step scored it, and which policy rule blocked it. The request text itself is only shown on demand, and every view is logged.*
 
-More details on every setting are in the project documentation [GitHub link].
+More details on every setting are in the [project documentation on GitHub](https://github.com/Arjahck/SenstvyGuard).
 
 
 ## Deployment
@@ -130,7 +132,7 @@ In total, one machine with a 12 GB NVIDIA graphics card, 8 cores, 16 GB of memor
 
 *Note:* The decision service needs no internet access. Only the gateway talks to the external AI providers.
 
-Code & further information: link
+Code & further information: <https://github.com/Arjahck/SenstvyGuard>
 
 Models: <https://huggingface.co/arthurrapp/senstvyguard>
 
@@ -165,7 +167,7 @@ Models: <https://huggingface.co/arthurrapp/senstvyguard>
 
 - Dataset blog post: creating the synthetic training data with Mistral Vibe [link]
 - Fine-tuning blog post: fine-tuning the decoders and distilling the encoder [link]
-- SenstvyGuard code and documentation [GitHub link]
+- SenstvyGuard code and documentation: <https://github.com/Arjahck/SenstvyGuard>
 - SenstvyGuard models: <https://huggingface.co/arthurrapp/senstvyguard>
 - LiteLLM: <https://docs.litellm.ai>
 - vLLM: <https://docs.vllm.ai>
