@@ -132,7 +132,7 @@ In total, one machine with a 12 GB NVIDIA graphics card, 8 cores, 16 GB of memor
 
 Code & further information: link
 
-Models: https://huggingface.co/arthurrapp/senstvyguard
+Models: <https://huggingface.co/arthurrapp/senstvyguard>
 
 
 ## Limitations
@@ -166,9 +166,9 @@ Models: https://huggingface.co/arthurrapp/senstvyguard
 - Dataset blog post: creating the synthetic training data with Mistral Vibe [link]
 - Fine-tuning blog post: fine-tuning the decoders and distilling the encoder [link]
 - SenstvyGuard code and documentation [GitHub link]
-- SenstvyGuard models: https://huggingface.co/arthurrapp/senstvyguard
-- LiteLLM: https://docs.litellm.ai
-- vLLM: https://docs.vllm.ai
-- Qwen3.5 models: https://huggingface.co/Qwen
-- mmBERT: https://huggingface.co/jhu-clsp/mmBERT-base
-- Oxide design system: https://github.com/oxidecomputer/design-system
+- SenstvyGuard models: <https://huggingface.co/arthurrapp/senstvyguard>
+- LiteLLM: <https://docs.litellm.ai>
+- vLLM: <https://docs.vllm.ai>
+- Qwen3.5 models: <https://huggingface.co/Qwen>
+- mmBERT: <https://huggingface.co/jhu-clsp/mmBERT-base>
+- Oxide design system: <https://github.com/oxidecomputer/design-system>
