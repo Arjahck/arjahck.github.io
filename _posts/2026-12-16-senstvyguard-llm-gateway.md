@@ -6,6 +6,8 @@ class: framed-images
 description: "A LiteLLM plug-in that checks every request against a company's register of sensitive data with a fine-tuned 4B model. It catches 99.5% of strictly confidential leaks in chat with 16 false alarms per 1,000 harmless chats; a 9B model without fine-tuning caught 71.8% of all leaks."
 ---
 
+![SenstvyGuard logo](/assets/senstvyguard/logo.svg){: .logo}
+
 ## The problem
 {: .tight}
 
