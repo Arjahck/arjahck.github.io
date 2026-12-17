@@ -8,7 +8,7 @@ description: "How the training data behind SenstvyGuard was built: 100 fictional
 
 ![SenstvyGuard logo](/assets/senstvyguard/logo.svg){: .logo}
 
-SenstvyGuard is a solution built around a model trained to detect sensitive corporate data. When the model detects sensitive data, policies determine how to handle it (allow, warn, block or reroute). A more detailed explanation can be found in the previous blog post: [SenstvyGuard: LLM Gateway to keep sensitive data under control](/2026/12/16/senstvyguard-llm-gateway/).
+SenstvyGuard is a solution built around a model trained to detect sensitive corporate data from the manufacturing industry. When the model detects sensitive data, policies determine how to handle it (allow, warn, block or reroute). A more detailed explanation can be found in the previous blog post: [SenstvyGuard: LLM Gateway to keep sensitive data under control](/2026/12/16/senstvyguard-llm-gateway/).
 
 This blog post covers, end to end, how the data behind the SenstvyGuard model was created, curated, evaluated and improved. I used labeled data for supervised fine-tuning, because labels give high accuracy and precision, faster convergence, and control over the domain and the edge cases.
 
