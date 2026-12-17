@@ -20,7 +20,7 @@ Furthermore, I was looking for a problem that would let me learn about dataset e
 ## The idea
 {: .tight}
 
-To solve this sub-problem (data loss prevention for sensitive data in LLM traffic) of the broader problem I've just described, I thought about training a model that understands sensitive data and can be hosted wherever necessary. Fine-tuning gives the model a sense of what sensitive data means for a specific industry, and also teaches it to use a register to detect sensitive data properly.
+To solve this sub-problem (data loss prevention for sensitive data in LLM traffic) of the broader problem I've just described, I thought about training a model that understands sensitive data from the manufacturing industry and can be hosted wherever necessary. Fine-tuning gives the model a sense of what sensitive data means for a specific industry, and also teaches it to use a register to detect sensitive data properly.
 
 The benefit of this approach is that LLM traffic is highly unpredictable because sensitive data can be phrased and sent to the models in many ways and shapes. This makes it harder to detect, and requires a setup that deeply understands what sensitive data is.
 
