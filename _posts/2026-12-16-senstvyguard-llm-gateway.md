@@ -63,7 +63,7 @@ Agents send their whole history with every request, so SenstvyGuard checks only 
 ###  Two models
 
 - **Encoder:** a classifier model (mmBERT, 307 million parameters) that never sees the register and only decides whether a request is clearly harmless. Its job is to reduce latency and work by sparing the decoder as much harmless traffic as possible.
-- **Decoder:** a language model (Qwen3.5, 4 billion parameters), fine-tuned on synthetic data (Dataset blog: [link]). It reads the company's register together with the request and answers with a label (allow, potentially sensitive, confidential or strictly confidential) and the exact entries that leak.
+- **Decoder:** a language model (Qwen3.5, 4 billion parameters), fine-tuned on synthetic data (Dataset blog: [SenstvyGuard: End-to-End Data Synthesis and Evaluation](/2026/12/17/senstvyguard-dataset-engineering/)). It reads the company's register together with the request and answers with a label (allow, potentially sensitive, confidential or strictly confidential) and the exact entries that leak.
 
 
 ### Results
@@ -167,7 +167,7 @@ Models: <https://huggingface.co/arthurrapp/senstvyguard>
 
 ## Annex
 
-- Dataset blog post: creating the synthetic training data with Mistral Vibe [link]
+- Dataset blog post: [SenstvyGuard: End-to-End Data Synthesis and Evaluation](/2026/12/17/senstvyguard-dataset-engineering/)
 - Fine-tuning blog post: fine-tuning the decoders and distilling the encoder [link]
 - SenstvyGuard code and documentation: <https://github.com/Arjahck/SenstvyGuard>
 - SenstvyGuard models: <https://huggingface.co/arthurrapp/senstvyguard>
