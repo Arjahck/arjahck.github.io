@@ -10,7 +10,7 @@ description: "LoRA fine-tuning of Qwen3.5 2B and 4B decoders on the SenstvyGuard
 
 SenstvyGuard is a solution built around a model trained to detect sensitive corporate data from the manufacturing industry. When the model detects sensitive data, policies determine how to handle it (allow, warn, block or reroute to a safe destination). A more detailed explanation can be found in the previous blog post: [SenstvyGuard: LLM Gateway to keep sensitive data under control](/2026/12/16/senstvyguard-llm-gateway/).
 
-This blog post covers, end to end, how I fine-tuned the model for [SenstvyGuard](/2026/12/16/senstvyguard-llm-gateway/). For this, I used a custom synthetic and curated dataset of chat and agent histories containing labeled sensitive information. This gives the model an understanding of what sensitive corporate manufacturing information is, how to identify it and how to classify it.
+This blog post covers, end to end, how I fine-tuned the model for [SenstvyGuard](/2026/12/16/senstvyguard-llm-gateway/). For this, I used a custom synthetic and curated dataset of chat and agent histories containing labeled sensitive information. This gives the model an understanding of what sensitive corporate manufacturing information is, how to identify it and how to classify it. The code is on [GitHub](https://github.com/Arjahck/SenstvyGuard) and the models are on [Hugging Face](https://huggingface.co/arthurrapp/senstvyguard).
 
 ## Dataset
 
@@ -304,7 +304,7 @@ The fine-tuning gain is clear against the zero-shot 9B, run in FP8 on the same t
 
 ## Encoder distillation
 
-The decoder is accurate but slow because each request carries the company's register that is often more than 10,000 tokens. The idea of the encoder is to act as a filter in front of of the decoder (use is optional). The encoder reads only the text, without the register, and clears the requests that are clearly harmless. Only the rest goes to the decoder.
+The decoder is accurate but slow because each request carries the company's register that is often more than 10,000 tokens. The idea of the encoder is to act as a filter in front of the decoder (use is optional). The encoder reads only the text, without the register, and clears the requests that are clearly harmless. Only the rest goes to the decoder.
 
 <pre class="mermaid center">
 flowchart LR
@@ -377,7 +377,7 @@ I trained each recipe 3 times with 3 different seeds and compared the averages, 
 
 The distilled encoder clears almost twice as many harmless agent blocks, but fewer chat records. I kept the distilled version, because the target measures the combined figure. The frozen encoder keeps all 3 seed models, averages their scores and uses one cut-off per traffic type, set just under the lowest real leak on validation.
 
-On the test companies, the frozen encoder forwarded 1,171 of the 1,172 real leaks (99.91%), and every strictly confidential chat leak. It cleared 46.5% of harmless traffic (chat 51.6%, agent blocks 42.2%) missing my tarfet.
+On the test companies, the frozen encoder forwarded 1,171 of the 1,172 real leaks (99.91%), and every strictly confidential chat leak. It cleared 46.5% of harmless traffic (chat 51.6%, agent blocks 42.2%) missing my target.
 
 ![Encoder gate on test](/assets/senstvyguard-finetune/04_encoder_gate_test.png)
 
@@ -389,11 +389,11 @@ On the test companies, the frozen encoder forwarded 1,171 of the 1,172 real leak
 - **Encoder target missed:** the encoder clears 46.5% of harmless traffic instead of 70%. The gateway therefore still sends about half of the harmless traffic to the decoder.
 - **Small slices:** some decisions rest on few records. The strictly confidential indirect slice has 87 validation records, so one record moves it by more than 1 point. Several comparisons between runs are within noise.
 - **One seed per decoder run:** each decoder run used a single seed. The encoder results show how much seeds can vary (16% to 45% on agent blocks), and the decoder runs may vary too.
-- **Latency not measured:** Latency was not measurement on production hardware.
+- **Latency not measured:** Latency was not measured on production hardware.
 
 ## What I learned
 
-- **Fine-tuning beats size:** The zero-shot 9B understood the task but not the scale. The fine-tuned 4B  catches 25 points more indirect leaks with almost 4 times fewer false alarms.
+- **Fine-tuning beats size:** The zero-shot 9B understood the task but not the scale. The fine-tuned 4B catches 25 points more indirect leaks with almost 4 times fewer false alarms.
 - **A model learns the shortcut the data allows:** The first pilot learned "no matching entry means allow". The fix was data (hidden-entry copies), not hyperparameters.
 - **Compare models at the same false-alarm rate:** A generated label is one operating point. Two models compared at their own labels can look different only because one is more cautious.
 - **Model errors find label errors:** In the first full run, 33 of 78 errors came from wrong or ambiguous labels. The error review is a cheap way to check the data.
@@ -412,6 +412,8 @@ On the test companies, the frozen encoder forwarded 1,171 of the 1,172 real leak
 
 ## Annex
 
+- SenstvyGuard code and documentation: <https://github.com/Arjahck/SenstvyGuard>
+- SenstvyGuard models: <https://huggingface.co/arthurrapp/senstvyguard>
 - SenstvyGuard gateway blog post: [SenstvyGuard: LLM Gateway to keep sensitive data under control](/2026/12/16/senstvyguard-llm-gateway/)
 - Previous blog post: [SenstvyGuard: End-to-End Data Synthesis and Evaluation](/2026/12/17/senstvyguard-dataset-engineering/)
 - Qwen3.5 models: <https://huggingface.co/Qwen>
