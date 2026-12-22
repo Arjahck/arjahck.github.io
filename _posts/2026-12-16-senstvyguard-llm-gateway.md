@@ -89,7 +89,7 @@ For comparison, a bigger model without fine-tuning (Qwen3.5 9B) caught only 71.8
 
 On the RTX 4070, a decision takes about 0.5 second, and 2-9 seconds for 4 simultaneous requests. With the encoder on the processor, it took about 1.1 seconds. In a small setup, the encoder saves work on the graphics card and not time.
 
-*Note:* The detailed results, with every slice and the training runs behind them, are in the fine-tuning blog post [link].
+*Note:* The detailed results, with every slice and the training runs behind them, are in the fine-tuning blog post: [SenstvyGuard: Fine-tuning on a custom sensitive information dataset](/2026/12/22/senstvyguard-fine-tuning/).
 
 
 ## Interface
@@ -168,7 +168,7 @@ Models: <https://huggingface.co/arthurrapp/senstvyguard>
 ## Annex
 
 - Dataset blog post: [SenstvyGuard: End-to-End Data Synthesis and Evaluation](/2026/12/17/senstvyguard-dataset-engineering/)
-- Fine-tuning blog post: fine-tuning the decoders and distilling the encoder [link]
+- Fine-tuning blog post: [SenstvyGuard: Fine-tuning on a custom sensitive information dataset](/2026/12/22/senstvyguard-fine-tuning/)
 - SenstvyGuard code and documentation: <https://github.com/Arjahck/SenstvyGuard>
 - SenstvyGuard models: <https://huggingface.co/arthurrapp/senstvyguard>
 - LiteLLM: <https://docs.litellm.ai>

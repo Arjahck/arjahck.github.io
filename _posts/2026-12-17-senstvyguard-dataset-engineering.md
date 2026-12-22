@@ -156,7 +156,7 @@ The whole dataset cost USD 303 at list prices. Everything ran through the Mistra
 
 ![Data pipeline spend by stage](/assets/senstvyguard-dataset/11_data_spend_by_stage.png)
 
-In the next blog post, I use the dataset to fine-tune a 2B and a 4B Qwen3.5 decoder model with LoRA. The 4B decoder then trains a BERT-style encoder (mmBERT) through distillation. See [link].
+In the next blog post, I use the dataset to fine-tune a 2B and a 4B Qwen3.5 decoder model with LoRA. The 4B decoder then trains a BERT-style encoder (mmBERT) through distillation. See [SenstvyGuard: Fine-tuning on a custom sensitive information dataset](/2026/12/22/senstvyguard-fine-tuning/).
 
 
 ## Limitations of AI-generated data
@@ -187,7 +187,7 @@ In the next blog post, I use the dataset to fine-tune a 2B and a 4B Qwen3.5 deco
 ## Annex
 
 - Previous blog post: [SenstvyGuard: LLM Gateway to keep sensitive data under control](/2026/12/16/senstvyguard-llm-gateway/)
-- Next blog post: fine-tuning the decoders and distilling the encoder [link]
+- Next blog post: [SenstvyGuard: Fine-tuning on a custom sensitive information dataset](/2026/12/22/senstvyguard-fine-tuning/)
 - Carlini et al., "Extracting Training Data from Large Language Models", USENIX Security 2021
 - Shumailov et al., "AI models collapse when trained on recursively generated data", Nature 2024
 - Mistral Vibe CLI: <https://docs.mistral.ai>
